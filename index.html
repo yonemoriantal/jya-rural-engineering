@@ -1,394 +1,675 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-<title>JYA Inc. — Rural Engineering & Infrastructure Support</title>
+  <!-- Primary SEO. Update title and description here if the rural practice positioning changes. -->
+  <title>Rural Engineering Support in Nebraska &amp; Iowa | JYA Inc.</title>
+  <meta name="description" content="JYA Inc. provides rural engineering support and rural infrastructure consulting for counties, municipalities, farms, co-ops, and rural building owners in Nebraska and Iowa. Cost estimating, public works support, 3D scanning, BIM/Revit, and flood recovery planning from Plattsmouth." />
+  <meta name="keywords" content="rural engineering support, rural infrastructure consulting, county public works, municipal public works, cost estimating, pre-construction estimating, project controls, agricultural facility upgrades, 3D scanning, as-built drafting, BIM, Revit, flood recovery, hazard mitigation planning, facility condition assessments, USDA REAP, HOMES, HEAR, Plattsmouth, Omaha, Council Bluffs, Cass County, Sarpy County, Douglas County, Nebraska, Iowa" />
+  <meta name="author" content="JYA Inc." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://jya-rural-engineering.com/" />
 
-<meta name="description" content="Rural engineering and technical consulting for counties, agencies, farms, and rural building owners. Infrastructure, agriculture, facilities, energy modeling, and resilience." />
-<meta name="author" content="JYA Inc." />
+  <!-- Open Graph -->
+  <meta property="og:title" content="Rural Engineering Support in Nebraska &amp; Iowa | JYA Inc." />
+  <meta property="og:description" content="Rural infrastructure consulting for counties, municipalities, farms, co-ops, and rural building owners across Nebraska and Iowa. Plattsmouth-based JYA Inc." />
+  <meta property="og:url" content="https://jya-rural-engineering.com/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:site_name" content="JYA Inc. Rural Engineering" />
 
-<style>
-*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-:root {
-  --navy:#0b1a2e; --slate:#1e2d40; --steel:#3a4f66;
-  --accent:#4a90d9; --accent-dim:#3670b0;
-  --white:#ffffff; --divider:#2c3e55;
-  --text-main:#d0d8e2; --text-muted:#8a9bb0;
-  --max-width:1120px;
-}
-html { scroll-behavior:smooth; font-size:16px; }
-body {
-  font-family:'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif;
-  background:var(--navy);
-  color:var(--text-main);
-  line-height:1.7;
-}
-a { color:var(--accent); text-decoration:none; }
-a:hover { color:var(--white); }
-.container { width:90%; max-width:var(--max-width); margin:0 auto; }
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Rural Engineering Support in Nebraska &amp; Iowa | JYA Inc." />
+  <meta name="twitter:description" content="Rural engineering support, cost estimating, and public works consulting for Nebraska and Iowa. UEI ZC7RMSNUJH81 · CAGE 1Z2V0 · Plattsmouth." />
 
-/* NAV */
-nav {
-  position:fixed; top:0; left:0; right:0; z-index:100;
-  background:rgba(11,26,46,.95);
-  border-bottom:1px solid var(--divider);
-}
-nav .container {
-  display:flex; align-items:center; justify-content:space-between;
-  padding:.85rem 0; gap:1rem; flex-wrap:wrap;
-}
-.brand { font-size:1.15rem; font-weight:700; color:#fff; letter-spacing:.04em; }
-.brand span { color:var(--accent); }
-nav ul { list-style:none; display:flex; gap:1.35rem; flex-wrap:wrap; }
-nav ul li a {
-  font-size:.82rem; font-weight:500; color:var(--text-muted);
-  text-transform:uppercase; letter-spacing:.08em;
-}
-nav ul li a:hover { color:#fff; }
+  <link rel="stylesheet" href="styles.css" />
 
-/* HERO */
-.hero {
-  min-height:100vh;
-  display:flex; align-items:center; justify-content:center;
-  text-align:center;
-  padding:8rem 0 6rem;
-  background:
-    radial-gradient(ellipse at 30% 20%, rgba(74,144,217,.08), transparent 60%),
-    radial-gradient(ellipse at 70% 80%, rgba(74,144,217,.05), transparent 50%),
-    var(--navy);
-}
-.hero h1 {
-  font-size:clamp(2.2rem,5vw,3.6rem);
-  font-weight:700; color:#fff;
-  line-height:1.15; margin-bottom:1rem;
-}
-.hero h1 span { color:var(--accent); }
-.hero .subtitle {
-  font-size:clamp(1rem,2vw,1.25rem);
-  color:var(--text-muted);
-  max-width:760px; margin:0 auto 1.5rem;
-}
-.hero .credentials {
-  font-size:.8rem; color:var(--steel);
-  letter-spacing:.06em;
-  text-transform:uppercase;
-  font-family:'Cascadia Code',monospace;
-  margin-bottom:1.5rem;
-}
-.cta-row {
-  display:flex; gap:1rem; justify-content:center;
-  flex-wrap:wrap; margin-top:1.5rem;
-}
-.btn {
-  display:inline-block; padding:.75rem 2rem;
-  font-size:.85rem; font-weight:600;
-  letter-spacing:.04em; text-transform:uppercase;
-  border-radius:4px;
-}
-.btn-primary { background:var(--accent); color:#fff; }
-.btn-primary:hover { background:var(--accent-dim); }
-.btn-outline {
-  border:1px solid var(--steel);
-  color:var(--text-main);
-}
-.btn-outline:hover {
-  border-color:var(--accent);
-  color:#fff;
-}
-
-/* SECTIONS */
-section { padding:5rem 0; }
-section:nth-child(even) { background:var(--slate); }
-.section-label {
-  font-size:.7rem; text-transform:uppercase;
-  letter-spacing:.16em; color:var(--accent);
-  margin-bottom:.5rem;
-}
-.section-title {
-  font-size:clamp(1.5rem,3vw,2rem);
-  font-weight:700; color:#fff;
-  margin-bottom:1rem;
-}
-.section-intro {
-  max-width:760px;
-  color:var(--text-muted);
-  margin-bottom:2.5rem;
-}
-.divider {
-  width:48px; height:3px;
-  background:var(--accent);
-  margin-bottom:2rem;
-}
-
-/* LAYOUTS */
-.about-grid { display:grid; grid-template-columns:1fr 1fr; gap:3rem; }
-.about-text p { margin-bottom:1rem; }
-.about-highlights { display:grid; grid-template-columns:1fr 1fr; gap:1.2rem; }
-.highlight-card {
-  background:var(--navy); border:1px solid var(--divider);
-  border-radius:6px; padding:1.4rem;
-}
-.highlight-card .number { font-size:1.8rem; font-weight:700; color:var(--accent); }
-.highlight-card .label { font-size:.78rem; color:var(--text-muted); text-transform:uppercase; }
-
-.services-grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(300px,1fr)); gap:1.5rem; }
-.service-card {
-  background:var(--navy); border:1px solid var(--divider);
-  border-radius:6px; padding:2rem;
-}
-.service-card h3 { color:#fff; margin-bottom:.6rem; }
-.service-card p { color:var(--text-muted); font-size:.9rem; }
-
-.contact-grid { display:grid; grid-template-columns:1fr 1fr; gap:3rem; }
-.contact-info-item { display:flex; gap:.75rem; margin-bottom:1.3rem; }
-.contact-form input, .contact-form textarea {
-  width:100%; padding:.75rem 1rem; margin-bottom:1rem;
-  background:var(--navy); border:1px solid var(--divider);
-  border-radius:4px; color:var(--text-main);
-}
-
-footer {
-  border-top:1px solid var(--divider);
-  padding:2.5rem 0; text-align:center;
-  font-size:.78rem; color:var(--text-muted);
-}
-</style>
+  <!-- Structured data for search engines. Keep email, UEI, CAGE, and NAICS in sync with the Contact section. -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "JYA Inc. Rural Engineering",
+    "legalName": "JYA, INC.",
+    "url": "https://jya-rural-engineering.com/",
+    "email": "jyainc@outlook.com",
+    "telephone": "+1-402-430-5418",
+    "description": "JYA Inc. provides rural engineering support and rural infrastructure consulting for counties, municipalities, farms, co-ops, and rural building owners in Nebraska and Iowa, including cost estimating, project controls, agricultural facility upgrades, 3D scanning and as-built drafting, BIM/Revit, flood recovery and hazard mitigation planning, facility condition assessments, and USDA REAP / HOMES and HEAR energy support.",
+    "foundingDate": "2017-02-24",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "302 Prairie Road",
+      "addressLocality": "Plattsmouth",
+      "addressRegion": "NE",
+      "postalCode": "68048",
+      "addressCountry": "US"
+    },
+    "areaServed": [
+      { "@type": "City", "name": "Plattsmouth" },
+      { "@type": "City", "name": "Omaha" },
+      { "@type": "City", "name": "Council Bluffs" },
+      { "@type": "AdministrativeArea", "name": "Cass County, Nebraska" },
+      { "@type": "AdministrativeArea", "name": "Sarpy County, Nebraska" },
+      { "@type": "AdministrativeArea", "name": "Douglas County, Nebraska" },
+      { "@type": "State", "name": "Nebraska" },
+      { "@type": "State", "name": "Iowa" },
+      { "@type": "Place", "name": "Rural Midwest" }
+    ],
+    "founder": {
+      "@type": "Person",
+      "name": "John Yonemori-Antal",
+      "jobTitle": "Owner",
+      "sameAs": "https://www.linkedin.com/in/jya402"
+    },
+    "identifier": [
+      { "@type": "PropertyValue", "name": "UEI", "value": "ZC7RMSNUJH81" },
+      { "@type": "PropertyValue", "name": "CAGE", "value": "1Z2V0" },
+      { "@type": "PropertyValue", "name": "Nebraska Vendor ID", "value": "3160456" },
+      { "@type": "PropertyValue", "name": "Nebraska Contractor Registration", "value": "24979-26" }
+    ],
+    "naics": "541330",
+    "knowsAbout": [
+      "Rural engineering support",
+      "Rural infrastructure consulting",
+      "County and municipal public works",
+      "Cost estimating",
+      "Pre-construction estimating",
+      "Project controls",
+      "Agricultural facility upgrades",
+      "3D scanning and as-built drafting",
+      "BIM and Revit",
+      "Flood recovery and hazard mitigation planning",
+      "Facility condition assessments",
+      "USDA REAP",
+      "HOMES and HEAR energy support"
+    ],
+    "hasOfferCatalog": {
+      "@type": "OfferCatalog",
+      "name": "JYA Inc. rural engineering services",
+      "itemListElement": [
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Rural Engineering Support and Rural Infrastructure Consulting" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "County and Municipal Public Works Support" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Cost Estimating, Pre-Construction Estimating, and Project Controls" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Agricultural Facility Upgrades" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "3D Scanning, As-Built Drafting, and BIM/Revit" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Facility Condition Assessments" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Flood Recovery and Hazard Mitigation Planning" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "USDA REAP and HOMES / HEAR Energy Support" } }
+      ]
+    },
+    "sameAs": [
+      "https://www.linkedin.com/in/jya402",
+      "https://jyainc.com",
+      "https://homes-hear-specialist.com"
+    ]
+  }
+  </script>
 </head>
-
 <body>
+  <!--
+    JYA Inc. rural engineering website for https://jya-rural-engineering.com
+    Edit visible copy in this file. Styles live in styles.css.
+    Contact email: jyainc@outlook.com
+    Stamped professional-engineer deliverables, if required, are provided through licensed teaming partners.
+  -->
+  <a class="skip-link" href="#main">Skip to content</a>
 
-<!-- NAVIGATION -->
-<nav>
-  <div class="container">
-    <a class="brand" href="#home">JYA<span>.</span></a>
-    <ul>
-      <li><a href="#about">About</a></li>
-      <li><a href="#services">Services</a></li>
-      <li><a href="#experience">Experience</a></li>
-      <li><a href="#contact">Contact</a></li>
-      <li><a href="https://jyainc.com">JYA Inc. (Mission-Critical)</a></li>
-    </ul>
-  </div>
-</nav>
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a class="brand" href="#home">
+        <span class="brand-mark" aria-hidden="true">JYA</span>
+        <span class="brand-text">
+          <span class="brand-name">JYA<span>.</span> Inc.</span>
+          <span class="brand-tag">Rural Engineering · Nebraska &amp; Iowa</span>
+        </span>
+      </a>
 
-<!-- HERO -->
-<section class="hero" id="home">
-  <div class="container">
-    <p class="credentials">RURAL · INFRASTRUCTURE · AGRICULTURE · ENERGY</p>
-    <h1>Engineering Support for Rural<br><span>Communities & Infrastructure</span></h1>
-    <p class="subtitle">
-      Federal-grade engineering discipline applied to aging infrastructure, 
-      agricultural facilities, tight budgets, and rural operations that must 
-      stay online during upgrades.
-    </p>
-    <div class="cta-row">
-      <a href="#services" class="btn btn-primary">Explore Services</a>
-      <a href="#contact" class="btn btn-outline">Get in Touch</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-menu" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav aria-label="Main navigation">
+        <ul class="nav-menu" id="site-menu">
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#region">Service Area</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a class="nav-sister" href="https://jyainc.com">JYA Inc.</a></li>
+          <li><a class="nav-sister" href="https://homes-hear-specialist.com">HOMES / HEAR</a></li>
+        </ul>
+      </nav>
     </div>
-  </div>
-</section>
+  </header>
 
-<!-- ABOUT -->
-<section id="about">
-  <div class="container">
-    <p class="section-label">About</p>
-    <h2 class="section-title">Rural Engineering Without Urban Complexity</h2>
-    <div class="divider"></div>
-
-    <div class="about-grid">
-      <div class="about-text">
-        <p>
-          JYA Inc. provides practical engineering support for rural counties, 
-          municipalities, farms, co-ops, and private rural building owners.
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="container">
+        <p class="hero-kicker">Plattsmouth · Cass County · Omaha Metro · Council Bluffs</p>
+        <h1>Rural engineering support for <span>Nebraska and Iowa</span></h1>
+        <p class="hero-lead">
+          JYA Inc. provides rural infrastructure consulting for counties, municipalities,
+          farms, co-ops, and rural building owners. Cost estimating, county and municipal
+          public works support, agricultural facility upgrades, and flood recovery planning
+          from a Plattsmouth office serving the Omaha metro and rural Midwest.
         </p>
-        <p>
-          We bring disciplined technical guidance to public works, agricultural 
-          facilities, and rural infrastructure — without large-firm overhead.
-        </p>
-        <p>
-          We also support <strong>HOMES and HEAR</strong> energy rebate programs, 
-          helping rural homeowners, contractors, and property owners access 
-          federal incentives for energy-efficient upgrades.
-        </p>
+        <ul class="credential-row" aria-label="Practice highlights">
+          <li>Counties &amp; towns</li>
+          <li>Farms &amp; co-ops</li>
+          <li>Estimating</li>
+          <li>BIM / Revit</li>
+          <li>Nebraska &amp; Iowa</li>
+        </ul>
+        <div class="cta-row">
+          <a class="btn btn-gold" href="#contact">Contact JYA Inc.</a>
+          <a class="btn btn-outline" href="#services">Rural services</a>
+        </div>
       </div>
+    </section>
 
-      <div class="about-highlights">
-        <div class="highlight-card"><div class="number">Rural</div><div class="label">Focused Practice</div></div>
-        <div class="highlight-card"><div class="number">Federal</div><div class="label">Discipline Applied</div></div>
-        <div class="highlight-card"><div class="number">Ag & Infra</div><div class="label">Core Experience</div></div>
-        <div class="highlight-card"><div class="number">Energy</div><div class="label">HOMES / HEAR Support</div></div>
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <div class="container">
+        <p class="section-label">About</p>
+        <h2 class="section-title">A Plattsmouth practice for rural work</h2>
+        <div class="rule"></div>
+        <div class="about-grid">
+          <div class="prose">
+            <p>
+              <strong>JYA Inc.</strong> is a one-person small business based at
+              302 Prairie Road, Plattsmouth, NE 68048, in Cass County and the Omaha metro.
+              John Yonemori-Antal, Owner, performs the work directly. The firm is registered
+              in SAM.gov as a small business and is a State of Nebraska vendor (ID 3160456).
+            </p>
+            <p>
+              This site is the rural practice of JYA Inc. It applies the same cost estimating,
+              pre-construction estimating, project controls, and BIM/Revit discipline used on
+              federal programs to rural communities that need clear scopes, realistic budgets,
+              and documentation that holds up in procurement.
+            </p>
+            <p>
+              Typical clients include county and municipal public works teams, farm and
+              agricultural operators, cooperatives, and rural building owners across Nebraska
+              and Iowa. Federal cost engineering and project controls remain available through
+              <a href="https://jyainc.com">jyainc.com</a>. HOMES and HEAR energy support is
+              covered on <a href="https://homes-hear-specialist.com">homes-hear-specialist.com</a>.
+            </p>
+            <p class="note-callout">
+              Stamped professional-engineer deliverables, if required, are provided through licensed teaming partners.
+            </p>
+          </div>
+          <div class="stat-grid" aria-label="Company highlights">
+            <div class="stat-card"><div class="value">NE / IA</div><div class="label">Primary service area</div></div>
+            <div class="stat-card"><div class="value">2017</div><div class="label">Established</div></div>
+            <div class="stat-card"><div class="value">541330</div><div class="label">Primary NAICS</div></div>
+            <div class="stat-card"><div class="value">Small</div><div class="label">Business size</div></div>
+          </div>
+        </div>
       </div>
-    </div>
-  </div>
-</section>
+    </section>
 
-<!-- SERVICES -->
-<section id="services">
-  <div class="container">
-    <p class="section-label">Services</p>
-    <h2 class="section-title">Rural Engineering Services</h2>
-    <div class="divider"></div>
-
-    <div class="services-grid">
-      <div class="service-card">
-        <h3>3D Scanning & As-Builts</h3>
-        <p>LiDAR scanning, point clouds, and accurate existing-conditions documentation.</p>
-      </div>
-      <div class="service-card">
-        <h3>Infrastructure & Facilities</h3>
-        <p>Condition assessments, MEP modernization, and compliance planning for rural buildings.</p>
-      </div>
-      <div class="service-card">
-        <h3>Agricultural Facilities</h3>
-        <p>Barns, grain systems, shops, ventilation, and utility upgrades.</p>
-      </div>
-      <div class="service-card">
-        <h3>HOMES / HEAR Energy Modeling</h3>
-        <p>Energy rebate modeling, submission packet preparation, and documentation aligned with federal HOMES and HEAR program requirements.</p>
-      </div>
-      <div class="service-card">
-        <h3>Energy & Cost Reduction</h3>
-        <p>Heat pump feasibility, solar assessment, utility coordination, and incentive navigation.</p>
-      </div>
-      <div class="service-card">
-        <h3>Resilience & Planning</h3>
-        <p>Flood recovery, hazard mitigation, and system redundancy for rural operations.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- EXPERIENCE (Updated with better formatting + transportation projects) -->
-<section id="experience">
-  <div class="container">
-    <p class="section-label">Experience</p>
-    <h2 class="section-title">Rural & Regional Infrastructure Projects</h2>
-    <div class="divider"></div>
-
-    <p class="section-intro">
-      Selected projects supporting water, wastewater, energy, utilities, ports, 
-      transportation, and resilience planning in rural and regional settings.
-    </p>
-
-    <div style="max-width: 880px; display: grid; gap: 1.4rem; margin-bottom: 2rem;">
-
-      <!-- Key Rural Projects -->
-      <div>
-        <strong>Guam Masterplan – Futenma Replacement & Camp Schwab</strong><br>
-        <span style="color:var(--text-muted);">U.S. Marine Corps | Guam / Okinawa</span><br>
-        Master planning for over 300 projects valued up to $4B, including major infrastructure development and program planning.
-      </div>
-
-      <div>
-        <strong>Offutt AFB Flood Recovery & Revised Master Plan</strong><br>
-        <span style="color:var(--text-muted);">U.S. Air Force | Nebraska</span><br>
-        Post-2019 flood recovery master plan including infrastructure planning, programming, and project development exceeding $750M.
-      </div>
-
-      <div>
-        <strong>Pima County Green Valley Wastewater Reclamation</strong><br>
-        <span style="color:var(--text-muted);">Arizona</span><br>
-        Wastewater infrastructure improvement and odor reduction project.
-      </div>
-
-      <div>
-        <strong>Sand Island Wastewater Treatment Plant Expansion – Phase 2</strong><br>
-        <span style="color:var(--text-muted);">Hawaii</span><br>
-        Primary treatment reconstruction and capacity improvements.
-      </div>
-
-      <div>
-        <strong>Kailua Wastewater Treatment Facility</strong><br>
-        <span style="color:var(--text-muted);">Hawaii</span><br>
-        Wastewater facility demolition and replacement.
-      </div>
-
-      <div>
-        <strong>Kalaeloa Renewable Energy Park (5 MW Solar)</strong><br>
-        <span style="color:var(--text-muted);">NAVFAC Hawaii</span><br>
-        Utility-scale solar facility with approximately 21,000 photovoltaic panels.
-      </div>
-
-      <div>
-        <strong>Apra Harbor Infrastructure Improvements</strong><br>
-        <span style="color:var(--text-muted);">Guam | U.S. Navy</span><br>
-        Major harbor infrastructure project ($400M+) including tunneling and bridge work.
-      </div>
-
-      <div>
-        <strong>Western Area Power Administration – Adams Tap</strong><br>
-        <span style="color:var(--text-muted);">Arizona</span><br>
-        Electrical utility and power infrastructure estimates and concept design.
-      </div>
-    </div>
-
-    <!-- Transportation Infrastructure -->
-    <h3 style="margin-bottom: 1rem; color: var(--white);">Transportation Infrastructure</h3>
-    
-    <div style="max-width: 880px; display: grid; gap: 1.2rem;">
-      <div>
-        <strong>Rail Bridge Projects</strong><br>
-        <span style="color:var(--text-muted);">Nebraska & Minnesota</span><br>
-        Rail bridge design and estimating projects.
-      </div>
-
-      <div>
-        <strong>Honolulu Light Rail Program</strong><br>
-        <span style="color:var(--text-muted);">Hawaii</span><br>
-        Concept estimates and value engineering, including bridge modifications, elevated rail, and utility relocations.
-      </div>
-
-      <div>
-        <strong>Honolulu Airport Construction Program</strong><br>
-        <span style="color:var(--text-muted);">Hawaii</span><br>
-        Estimates for ongoing airport construction and infrastructure work.
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- CONTACT -->
-<section id="contact">
-  <div class="container">
-    <p class="section-label">Contact</p>
-    <h2 class="section-title">Start a Conversation</h2>
-    <div class="divider"></div>
-
-    <div class="contact-grid">
-      <div>
+    <!-- WHO WE SERVE -->
+    <section class="section section-alt" id="clients">
+      <div class="container">
+        <p class="section-label">Who we serve</p>
+        <h2 class="section-title">Rural communities, public works, and agricultural operators</h2>
+        <div class="rule"></div>
         <p class="section-intro">
-          Supporting rural counties, agencies, farms, and building owners 
-          across the Midwest and Great Plains.
+          Assignments are scoped for owners who need practical rural engineering support
+          without large-firm overhead: a defined problem, a usable estimate, and documents
+          that a county board, farm operator, or contractor can act on.
+        </p>
+        <div class="audience-grid">
+          <article class="audience-card">
+            <div class="service-icon" aria-hidden="true">01</div>
+            <h3>Counties and municipalities</h3>
+            <p>
+              County and municipal public works support for facilities, utilities, shops,
+              and community buildings. Help with scopes, cost estimating, and project controls
+              when staff and budgets are limited.
+            </p>
+          </article>
+          <article class="audience-card">
+            <div class="service-icon" aria-hidden="true">02</div>
+            <h3>Farms, co-ops, and ag facilities</h3>
+            <p>
+              Agricultural facility upgrades for barns, shops, grain handling, ventilation,
+              and utility systems. Work is planned so operations can stay online during
+              repairs and modernization.
+            </p>
+          </article>
+          <article class="audience-card">
+            <div class="service-icon" aria-hidden="true">03</div>
+            <h3>Rural building owners</h3>
+            <p>
+              Facility condition assessments, as-built drafting, and energy-upgrade support
+              for rural building owners who need existing conditions documented before
+              repair, remodel, or incentive applications.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="section" id="services">
+      <div class="container">
+        <p class="section-label">Services</p>
+        <h2 class="section-title">Rural engineering and infrastructure consulting</h2>
+        <div class="rule"></div>
+        <p class="section-intro">
+          Services stay close to documented JYA Inc. capabilities: estimating, project controls,
+          BIM and quantity support, condition assessment, and energy documentation.
+          Each engagement is sized for a discrete rural or municipal need.
+        </p>
+        <div class="services-grid">
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">01</div>
+            <h3>Rural engineering support</h3>
+            <p>
+              Rural infrastructure consulting for aging buildings, utilities, and site systems.
+              Clear technical guidance for owners who need a practical path from existing
+              conditions to a scoped repair or upgrade.
+            </p>
+          </article>
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">02</div>
+            <h3>County &amp; municipal public works</h3>
+            <p>
+              Support for county and municipal public works: facility planning, estimate
+              review, and documentation that fits local procurement. Useful for shops,
+              community buildings, and small utility or site projects.
+            </p>
+          </article>
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">03</div>
+            <h3>Cost estimating &amp; project controls</h3>
+            <p>
+              Cost estimating and pre-construction estimating for rural facilities and
+              infrastructure, plus project controls and schedule support so owners can
+              track cost and progress after award.
+            </p>
+          </article>
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">04</div>
+            <h3>Agricultural facility upgrades</h3>
+            <p>
+              Planning and estimating support for agricultural facility upgrades, including
+              shops, storage, ventilation, and utility work. Scopes are written so a farm
+              or co-op can compare contractor proposals on the same basis.
+            </p>
+          </article>
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">05</div>
+            <h3>3D scanning, as-builts &amp; BIM/Revit</h3>
+            <p>
+              3D scanning and as-built drafting for buildings with incomplete drawings,
+              plus BIM/Revit documentation and quantity support. John is an Autodesk Revit
+              Certified Trainer and holds the AGC BIM Certificate of Management.
+            </p>
+          </article>
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">06</div>
+            <h3>Facility condition assessments</h3>
+            <p>
+              Facility condition assessments that record observed deficiencies, remaining
+              useful work, and order-of-magnitude repair needs. The same assessment
+              discipline was used on about 100 Veterans Affairs property condition
+              assessments in 2018–2019.
+            </p>
+          </article>
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">07</div>
+            <h3>Flood recovery &amp; hazard mitigation</h3>
+            <p>
+              Flood recovery and hazard mitigation planning support, including programming
+              estimates and repair-versus-replace comparisons. Nebraska experience includes
+              Offutt Air Force Base flood-recovery programming after the 2019 flood.
+            </p>
+          </article>
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">08</div>
+            <h3>USDA REAP / HOMES &amp; HEAR energy support</h3>
+            <p>
+              USDA REAP documentation support for rural businesses and agricultural producers,
+              and HOMES &amp; HEAR energy support for Nebraska and Iowa properties.
+              Dedicated energy-program pages live on the sister site.
+            </p>
+            <a href="https://homes-hear-specialist.com">HOMES / HEAR energy support →</a>
+            <a href="https://jyainc.com">Federal cost engineering →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICE AREA -->
+    <section class="section section-alt" id="region">
+      <div class="container">
+        <p class="section-label">Service area</p>
+        <h2 class="section-title">Nebraska, Iowa, and the rural Midwest</h2>
+        <div class="rule"></div>
+        <p class="section-intro">
+          JYA Inc. is based in Plattsmouth and works with rural communities, counties,
+          and agricultural operators across Nebraska and Iowa, including the Omaha metro
+          and Council Bluffs. Remote and hybrid delivery is available when a site visit
+          is not required for the first scoping conversation.
+        </p>
+        <ul class="region-list" aria-label="Places served">
+          <li>Plattsmouth</li>
+          <li>Omaha metro</li>
+          <li>Council Bluffs</li>
+          <li>Cass County</li>
+          <li>Sarpy County</li>
+          <li>Douglas County</li>
+          <li>Nebraska</li>
+          <li>Iowa</li>
+          <li>Rural Midwest</li>
+        </ul>
+        <div class="diff-grid">
+          <article class="diff-card">
+            <h3>Local office, principal-led work</h3>
+            <p>
+              The principal performs the work directly from Plattsmouth. That suits
+              discrete estimating, assessment, and documentation assignments for rural owners.
+            </p>
+          </article>
+          <article class="diff-card">
+            <h3>Same firm as the federal practice</h3>
+            <p>
+              Federal cost engineering, DD Form 1391 support, and project controls are
+              described on <a href="https://jyainc.com">jyainc.com</a>. Rural clients
+              receive the same estimating discipline at a local scale.
+            </p>
+          </article>
+          <article class="diff-card">
+            <h3>Energy programs next door</h3>
+            <p>
+              HOMES / HEAR energy support and related documentation are covered on
+              <a href="https://homes-hear-specialist.com">homes-hear-specialist.com</a>,
+              including USDA REAP questions that overlap with rural facility upgrades.
+            </p>
+          </article>
+          <article class="diff-card">
+            <h3>Licensed teaming when stamps are required</h3>
+            <p>
+              Available as a subcontractor or teaming partner. Stamped professional-engineer
+              deliverables, if required, are provided through licensed teaming partners.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CAPABILITIES -->
+    <section class="section" id="capabilities">
+      <div class="container">
+        <p class="section-label">Capabilities</p>
+        <h2 class="section-title">Credentials and tools used on rural assignments</h2>
+        <div class="rule"></div>
+        <p class="section-intro">
+          Estimating credentials, BIM training, and the software used for takeoff, pricing,
+          as-built documentation, and project controls.
+        </p>
+        <div class="cap-grid">
+          <div class="cap-item"><span class="mark" aria-hidden="true">✓</span><span>Project Management Professional (PMP)</span></div>
+          <div class="cap-item"><span class="mark" aria-hidden="true">✓</span><span>Certified Professional Estimator (CPE)</span></div>
+          <div class="cap-item"><span class="mark" aria-hidden="true">✓</span><span>Certified Cost Professional (CCP)</span></div>
+          <div class="cap-item"><span class="mark" aria-hidden="true">✓</span><span>Certified Construction Manager (CCM)</span></div>
+          <div class="cap-item"><span class="mark" aria-hidden="true">✓</span><span>Autodesk Revit Certified Trainer</span></div>
+          <div class="cap-item"><span class="mark" aria-hidden="true">✓</span><span>AGC Certificate of Management — BIM</span></div>
+          <div class="cap-item"><span class="mark" aria-hidden="true">✓</span><span>SAM.gov Registered Small Business</span></div>
+          <div class="cap-item"><span class="mark" aria-hidden="true">✓</span><span>Nebraska Contractor Reg. #24979-26</span></div>
+        </div>
+
+        <h3 class="section-title" style="margin-top:2.4rem; font-size:1.3rem;">Estimating, BIM, and controls tools</h3>
+        <div class="rule"></div>
+        <div class="tools-grid">
+          <article class="tool-card">
+            <h3>InEight Estimating Suite</h3>
+            <p>Structured takeoff, pricing, and estimate assembly for facilities and site work.</p>
+          </article>
+          <article class="tool-card">
+            <h3>Sage Timberline Estimating</h3>
+            <p>Cost databases and estimate production for building and repair packages.</p>
+          </article>
+          <article class="tool-card">
+            <h3>Autodesk QTO / Forma</h3>
+            <p>Quantity takeoff and model-based measurement supporting design-phase estimates.</p>
+          </article>
+          <article class="tool-card">
+            <h3>Revit / BIM</h3>
+            <p>As-built drafting, concept design, quantity support, and BIM coordination workflows.</p>
+          </article>
+          <article class="tool-card">
+            <h3>RS Means and takeoff tools</h3>
+            <p>Published cost data, Bluebeam, and related quantity workflows for owner estimates.</p>
+          </article>
+          <article class="tool-card">
+            <h3>Scheduling and controls</h3>
+            <p>Primavera P6, Microsoft Project, and earned-value style cost and schedule tracking.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="section section-alt" id="experience">
+      <div class="container">
+        <p class="section-label">Experience</p>
+        <h2 class="section-title">Documented work that informs rural assignments</h2>
+        <div class="rule"></div>
+        <p class="section-intro">
+          Unclassified summaries drawn from the JYA Inc. Capabilities Statement and the
+          principal’s preconstruction estimating record. These programs are not presented
+          as county contracts. They show the estimating, assessment, flood-recovery, and
+          BIM methods applied to rural and municipal work. Classified work is omitted.
+        </p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Program</th>
+                <th>Agency / Location</th>
+                <th>Support</th>
+                <th>Period</th>
+                <th>Program magnitude</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td data-label="Program">Offutt AFB flood recovery and revised master plan</td>
+                <td data-label="Agency / Location">AFCEC / 55th Civil Engineer Squadron and NC3 Enterprise Center, Nebraska</td>
+                <td data-label="Support">Member of the initial 2019 flood-recovery team; DD Form 1391s with concept designs and estimates; later AFCEC Natural Disaster Recovery execution support</td>
+                <td data-label="Period">2019–2021; execution support from October 2023</td>
+                <td data-label="Program magnitude">Estimating of new and repair work exceeded $750 million</td>
+              </tr>
+              <tr>
+                <td data-label="Program">Veterans Affairs Medical Centers</td>
+                <td data-label="Agency / Location">Department of Veterans Affairs, nationwide</td>
+                <td data-label="Support">Estimating for security improvements and construction packages; about 100 property condition assessments in 2018–2019</td>
+                <td data-label="Period">2018</td>
+                <td data-label="Program magnitude">Hospital-replacement program magnitude over $500 million</td>
+              </tr>
+              <tr>
+                <td data-label="Program">Veterans Affairs Sheridan campus</td>
+                <td data-label="Agency / Location">Department of Veterans Affairs, Sheridan, Wyoming</td>
+                <td data-label="Support">Design-build estimates for twelve new construction projects, including a 3D site plan and individual 3D models for estimating</td>
+                <td data-label="Period">2020</td>
+                <td data-label="Program magnitude">—</td>
+              </tr>
+              <tr>
+                <td data-label="Program">AFCEC worldwide estimating</td>
+                <td data-label="Agency / Location">AFCEC, CONUS and OCONUS</td>
+                <td data-label="Support">Ninety-six CONUS and OCONUS estimates, including a 2019 Molesworth Range CFTP response and estimate reviews</td>
+                <td data-label="Period">2019–2020</td>
+                <td data-label="Program magnitude">—</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="table-note">
+          Dollar figures represent overall program magnitudes, not JYA Inc. contract prices.
+          Dates above follow the April 2024 unclassified project overview and February 2024
+          work-history record cited in the Capabilities Statement.
         </p>
 
-        <div class="contact-info-item">
-          <div><strong>Email</strong></div>
-          <div><a href="mailto:john@jyainc.com">john@jyainc.com</a></div>
+        <h3 class="section-title" style="margin-top:2.4rem; font-size:1.3rem;">Regional and energy-related estimating</h3>
+        <div class="rule"></div>
+        <div class="extra-list">
+          <article class="extra-item">
+            <h3>Council Bluffs data center</h3>
+            <p>
+              Senior MEP estimator on a Council Bluffs, Iowa, data center while with PayneCrest.
+              Regional mechanical and electrical estimating experience for Iowa and the Omaha metro.
+              Period noted on the principal’s résumé: 2011–2015 estimating roles.
+            </p>
+          </article>
+          <article class="extra-item">
+            <h3>Kalaeloa Renewable Energy Park</h3>
+            <p>
+              NAVFAC Hawaii. Concept estimating for the 5 MW Kalaeloa Renewable Energy Park,
+              relevant to rural energy and USDA REAP conversations that need a realistic first cost.
+            </p>
+          </article>
+          <article class="extra-item">
+            <h3>Veterans Affairs Reno Building 1D seismic renovation</h3>
+            <p>
+              Department of Veterans Affairs, Reno, Nevada. Estimated the approximately
+              $230 million phased seismic renovation within 0.2% of the Veterans Affairs target,
+              plus critical-power, generator, clinic, and design-build parking garage estimates.
+              Period: March 2017–March 2019.
+            </p>
+          </article>
         </div>
-        <div class="contact-info-item">
-          <div><strong>Phone</strong></div>
-          <div><a href="tel:+14024305418">(402) 430-5418</a></div>
-        </div>
+        <p class="table-note">
+          Additional dollar figures above are program or estimate magnitudes from the principal’s
+          unclassified résumé, not JYA Inc. contract prices.
+        </p>
       </div>
+    </section>
 
-      <div class="contact-form">
-        <input type="text" placeholder="Your Name" />
-        <input type="email" placeholder="Your Email" />
-        <textarea placeholder="How can we help?"></textarea>
-        <button class="btn btn-primary">Send Message</button>
+    <!-- CONTACT -->
+    <section class="section" id="contact">
+      <div class="container">
+        <p class="section-label">Contact</p>
+        <h2 class="section-title">Direct contact and procurement facts</h2>
+        <div class="rule"></div>
+        <p class="section-intro">
+          Reach John Yonemori-Antal, Owner, for rural engineering support, county or municipal
+          estimating, agricultural facility questions, or teaming discussions.
+        </p>
+        <div class="contact-grid">
+          <div>
+            <div class="contact-actions">
+              <a class="action-card" href="mailto:jyainc@outlook.com">
+                <span class="label">Email</span>
+                <span class="value">jyainc@outlook.com</span>
+              </a>
+              <a class="action-card" href="tel:+14024305418">
+                <span class="label">Call</span>
+                <span class="value">(402) 430-5418</span>
+              </a>
+              <a class="action-card" href="https://www.linkedin.com/in/jya402">
+                <span class="label">LinkedIn</span>
+                <span class="value">linkedin.com/in/jya402</span>
+              </a>
+            </div>
+            <p class="office-line">
+              Office: 302 Prairie Road, Plattsmouth, NE 68048<br />
+              John Yonemori-Antal, Owner, JYA Inc.
+            </p>
+          </div>
+
+          <aside class="facts-card" aria-labelledby="facts-heading">
+            <h3 id="facts-heading">JYA Inc. Procurement &amp; Registration</h3>
+            <p class="facts-lead">Use these identifiers for county, municipal, state, and federal procurement packages.</p>
+            <dl class="facts-list">
+              <div>
+                <dt>Legal Name</dt>
+                <dd>JYA Inc. (JYA, INC.)</dd>
+              </div>
+              <div>
+                <dt>UEI</dt>
+                <dd>ZC7RMSNUJH81</dd>
+              </div>
+              <div>
+                <dt>CAGE</dt>
+                <dd>1Z2V0</dd>
+              </div>
+              <div>
+                <dt>Primary NAICS</dt>
+                <dd>541330 (Engineering Services)</dd>
+              </div>
+              <div>
+                <dt>Registrations</dt>
+                <dd>SAM.gov Registered Small Business · State of Nebraska Vendor ID 3160456 · Nebraska Contractor Reg. #24979-26</dd>
+              </div>
+              <div>
+                <dt>Office</dt>
+                <dd>302 Prairie Road, Plattsmouth, NE 68048 · Serving Nebraska and Iowa</dd>
+              </div>
+            </dl>
+          </aside>
+        </div>
       </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h2>JYA Inc.</h2>
+          <p>Rural engineering support and rural infrastructure consulting for Nebraska and Iowa, from Plattsmouth.</p>
+        </div>
+        <div>
+          <h2>On this site</h2>
+          <ul class="footer-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#region">Service Area</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Sister practices</h2>
+          <ul class="footer-sister">
+            <li><a href="https://jyainc.com">Federal Cost Engineering &amp; Project Controls</a></li>
+            <li><a href="https://homes-hear-specialist.com">HOMES / HEAR Energy Support</a></li>
+            <li><a href="https://www.linkedin.com/in/jya402">LinkedIn</a></li>
+            <li><a href="mailto:jyainc@outlook.com">jyainc@outlook.com</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="footer-meta">© 2026 JYA Inc. All rights reserved. UEI ZC7RMSNUJH81 · CAGE 1Z2V0</p>
     </div>
-  </div>
-</section>
+  </footer>
 
-<footer>
-  © 2026 JYA Inc. — Rural Engineering & Energy Support<br>
-  <a href="https://jyainc.com" style="margin-top: 0.75rem; display: inline-block;">
-    JYA Inc. — Mission-Critical Project Controls →
-  </a>
-</footer>
+  <script>
+    /* Mobile navigation: open/close the menu and collapse it after an in-page jump. */
+    const toggle = document.querySelector(".nav-toggle");
+    const menu = document.querySelector(".nav-menu");
 
+    toggle.addEventListener("click", () => {
+      const open = menu.classList.toggle("open");
+      toggle.setAttribute("aria-expanded", String(open));
+    });
+
+    document.querySelectorAll('a[href^="#"]').forEach((link) => {
+      link.addEventListener("click", (event) => {
+        const target = document.querySelector(link.getAttribute("href"));
+        if (!target) return;
+        event.preventDefault();
+        target.scrollIntoView({ behavior: "smooth" });
+        menu.classList.remove("open");
+        toggle.setAttribute("aria-expanded", "false");
+      });
+    });
+  </script>
 </body>
 </html>
