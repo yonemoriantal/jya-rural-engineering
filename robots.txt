@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jya-rural-engineering.com/sitemap.xml
